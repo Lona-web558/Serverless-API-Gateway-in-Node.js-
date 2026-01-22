@@ -1,0 +1,25 @@
+I'll create a serverless API Gateway in traditional JavaScript using Node.js with basic modules.
+
+I've created a serverless API Gateway in traditional JavaScript that's compatible with AWS Lambda and API Gateway. Here's what it includes:
+
+**Features:**
+- Traditional JavaScript syntax (no arrow functions, only `var`, no `const`)
+- CORS support with preflight handling
+- RESTful routing system
+- Multiple HTTP methods (GET, POST, PUT, DELETE, OPTIONS)
+- Error handling and validation
+- Mock CRUD operations for users
+- Health check endpoint
+- Proxy functionality for external API calls
+
+**Available Routes:**
+- `GET /health` - Health check
+- `GET /api/users` - Get all users (with pagination)
+- `POST /api/users` - Create a user
+- `GET /api/users/{id}` - Get specific user
+- `PUT /api/users/{id}` - Update user
+- `DELETE /api/users/{id}` - Delete user
+- `GET /api/proxy?url=...` - Proxy external requests
+
+**Deployment:**
+To use this with AWS Lambda, you would deploy it with the API Gateway trigger configured to pass HTTP events to the Lambda function. The code follows the standard Lambda handler signature and returns properly formatted API Gateway responses.
